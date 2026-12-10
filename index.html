@@ -1,88 +1,225 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Abhishek Krishna S— Portfolio</title>
-  <meta name="description" content="Cybersecurity Portfolio" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Abhishek Krishna S | Cybersecurity Portfolio</title>
+
+  <meta name="description" content="Abhishek Krishna S - IT Operations Engineer and Cybersecurity Professional with experience in Microsoft Sentinel, Microsoft Defender, Azure Logic Apps, SOC Operations and MISP.">
+
+  <meta name="author" content="Abhishek Krishna S">
+
+  <meta name="theme-color" content="#0f1724">
 
   <style>
-    :root{
-      --bg:#0f1724;
-      --card:#0b1120;
-      --muted:#9aa4b2;
-      --accent:#34d399;
+    :root {
+      --bg: #0f1724;
+      --card: #0b1120;
+      --muted: #9aa4b2;
+      --accent: #34d399;
       --glass: rgba(255,255,255,0.03);
-      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      --text: #e6eef6;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI",
+        Roboto, Arial, sans-serif;
     }
 
-.profile img {
-  border-radius: 12px;
-  box-shadow: 0 0 15px #34d399;
-}
-
-
-     h2, h3 {
-  color: var(--accent);
-}
-
-
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      background:linear-gradient(180deg,var(--bg),#07101a 80%);
-      color:#e6eef6;
-      line-height:1.45;
-      padding-bottom:80px;
-    }
-    header{
-      position:sticky;
-      top:0;
-      backdrop-filter: blur(6px);
-      background: linear-gradient(180deg, rgba(5,10,15,0.6), rgba(5,10,15,0.25));
-      border-bottom:1px solid rgba(255,255,255,0.03);
-      z-index:50;
-    }
-    .container{max-width:1000px;margin:0 auto;padding:18px;}
-    nav{display:flex;align-items:center;justify-content:space-between}
-    .brand{font-weight:700;}
-    .menu{display:flex;gap:14px;}
-    .menu a{color:var(--muted);text-decoration:none}
-    .menu a:hover{color:#fff}
-
-    .hero{display:flex;gap:28px;align-items:center;padding:48px 18px;}
-    .hero-left{flex:1}
-    .eyebrow{color:var(--accent);font-weight:600;margin-bottom:8px}
-    h1{font-size:2.1rem;margin:6px 0 10px}
-    p.lead{color:var(--muted);max-width:70%}
-
-    .hero-right{width:220px}
-    .profile{
-      width:220px;height:220px;border-radius:14px;overflow:hidden;
-      background:linear-gradient(135deg,#082b2a,#06203a);
-      display:flex;align-items:center;justify-content:center;
-      border:1px solid rgba(255,255,255,0.04)
+    * {
+      box-sizing: border-box;
     }
 
-    section{max-width:1000px;margin:28px auto;padding:18px}
-    .card{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:12px}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
-    .btn{padding:10px 14px;border-radius:10px;background:var(--accent);color:#042026;font-weight:700;text-decoration:none}
-    .muted{color:var(--muted)}
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--bg), #07101a 80%);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 30px;
+    }
 
-#experience {
-  padding: 60px 20px;
-}
+    h2, h3 {
+      color: var(--accent);
+    }
 
-.experience-item {
-  background: #111;
-  padding: 20px;
-  margin-top: 20px;
-  border-radius: 8px;
-}
+    a {
+      transition: 0.25s ease;
+    }
 
-    /* --------------------- CERTIFICATE SECTION ---------------------- */
+    /* HEADER */
+
+    header {
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+      background: rgba(5,10,15,0.9);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      z-index: 50;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+
+    .menu {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .menu a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .menu a:hover {
+      color: var(--accent);
+    }
+
+    /* HERO */
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      padding: 65px 20px;
+    }
+
+    .hero-left {
+      flex: 1;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      line-height: 1.25;
+      margin: 6px 0 15px;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 750px;
+    }
+
+    .hero-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #7fa1ff;
+      text-decoration: none;
+    }
+
+    .social-link:hover {
+      color: var(--accent);
+    }
+
+    .social-link img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #042026;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 15px rgba(52,211,153,0.3);
+    }
+
+    /* COMMON SECTIONS */
+
+    section {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-color: rgba(52,211,153,0.3);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    /* EXPERIENCE */
+
+    .experience-item {
+      background: #111c2d;
+      padding: 24px;
+      margin-top: 18px;
+      border-radius: 12px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .experience-item ul {
+      padding-left: 22px;
+    }
+
+    .experience-item li {
+      margin-bottom: 9px;
+      color: var(--muted);
+    }
+
+    /* CERTIFICATES */
 
     .cert-grid {
       display: grid;
@@ -102,7 +239,7 @@
     }
 
     .cert-item:hover {
-      transform: scale(1.03);
+      transform: translateY(-4px);
       border-color: var(--accent);
     }
 
@@ -113,25 +250,28 @@
       border-radius: 8px;
     }
 
-    /* Modal Popup */
+    /* CERTIFICATE MODAL */
+
     #certModal {
       position: fixed;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100%;
       height: 100%;
-      background: rgba(0,0,0,0.8);
+      background: rgba(0,0,0,0.9);
       display: none;
       align-items: center;
       justify-content: center;
       z-index: 300;
+      padding: 15px;
     }
 
     .modal-content {
       background: var(--card);
       padding: 20px;
-      width: 90%;
-      max-width: 700px;
+      width: 100%;
+      max-width: 750px;
+      max-height: 95vh;
+      overflow-y: auto;
       border-radius: 12px;
       position: relative;
       border: 1px solid rgba(255,255,255,0.1);
@@ -146,80 +286,150 @@
 
     .close-btn {
       position: absolute;
-      top: 8px;
-      right: 12px;
-      font-size: 26px;
+      top: 5px;
+      right: 14px;
+      font-size: 30px;
       cursor: pointer;
-      color: #fff;
+      color: white;
     }
 
     .cert-desc {
       margin-top: 12px;
       color: var(--muted);
-      font-size: 0.95rem;
     }
-/* ================= CUSTOM CURSOR ================= */
 
-.custom-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 42px;
-  height: 42px;
-  border: 1px solid rgba(52, 211, 153, 0.65);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 9999;
-  transform: translate(-50%, -50%);
-  transition:
-    width 0.25s ease,
-    height 0.25s ease,
-    border-color 0.25s ease,
-    background 0.25s ease;
-}
+    /* CONTACT */
 
-.cursor-dot {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 8px;
-  height: 8px;
-  background: var(--accent);
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 10000;
-  transform: translate(-50%, -50%);
-  box-shadow: 0 0 10px rgba(52, 211, 153, 0.7);
-}
+    .contact-details p {
+      color: var(--muted);
+      margin: 12px 0;
+    }
 
-/* Cursor interaction with clickable elements */
-.custom-cursor.hover {
-  width: 58px;
-  height: 58px;
-  border-color: var(--accent);
-  background: rgba(52, 211, 153, 0.05);
-}
+    .contact-details strong {
+      color: var(--accent);
+    }
 
-/* Hide on touch/mobile devices */
-@media (hover: none), (pointer: coarse) {
-  .custom-cursor,
-  .cursor-dot {
-    display: none;
-  }
-}
-    
-    
-    /* ---------------------------------------------------------------- */
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 45px;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* CUSTOM CURSOR */
+
+    .custom-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 42px;
+      height: 42px;
+      border: 1px solid rgba(52,211,153,0.65);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%,-50%);
+      transition: width .25s, height .25s, background .25s;
+    }
+
+    .custom-cursor.hover {
+      width: 58px;
+      height: 58px;
+      background: rgba(52,211,153,0.05);
+    }
+
+    .cursor-dot {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 10000;
+      transform: translate(-50%,-50%);
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .custom-cursor,
+      .cursor-dot {
+        display: none;
+      }
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media (max-width: 768px) {
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .menu {
+        gap: 12px;
+      }
+
+      .hero {
+        padding: 35px 18px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 14px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-content iframe {
+        height: 320px;
+      }
+    }
+
+    @media (max-width: 480px) {
+
+      .hero {
+        padding: 25px 15px;
+      }
+
+      h1 {
+        font-size: 1.55rem;
+      }
+
+      .menu a {
+        font-size: 0.82rem;
+      }
+
+      .hero-links {
+        gap: 15px;
+      }
+
+      .experience-item {
+        padding: 16px;
+      }
+    }
+
   </style>
 </head>
 
-
 <body>
+
+  <!-- HEADER -->
 
   <header>
     <div class="container">
       <nav>
-        <div class="brand ">ABHISHEK KRISHNA S</div>
+        <div class="brand">ABHISHEK KRISHNA S</div>
+
         <div class="menu">
           <a href="#about">About</a>
           <a href="#education">Education</a>
@@ -236,317 +446,678 @@
 
   <main>
 
-<!-- ================= HERO SECTION ================== -->
-<section class="hero" style="display:flex; align-items:center; gap:40px; padding:40px 0;">
+    <!-- HERO SECTION -->
 
-  <!-- LEFT SIDE -->
-  <div class="hero-left" style="flex:1;">
+    <section class="hero">
 
-    <div class="eyebrow">Cyber Security Graduate</div>
-      <h1 style="white-space: nowrap;">Hi — I'm 
-  <span style="color:var(--accent)">ABHISHEK KRISHNA S</span>
-</h1>
+      <div class="hero-left">
 
-      I am a 23-year-Old passionate Cyber security enthusiast currently working as ITOps Engineer and building a strong Cyber security career.
-    </p>
+        <div class="eyebrow">
+          IT Operations Engineer | Cybersecurity Professional
+        </div>
 
-    <!-- SOCIAL LINKS (LinkedIn, Gmail, Resume) -->
-    <div style="display:flex; gap:20px; align-items:center; margin-top:15px;">
+        <h1>
+          Hi — I'm
+          <span style="color:var(--accent)">
+            ABHISHEK KRISHNA S
+          </span>
+        </h1>
 
-      <!-- LinkedIn -->
-      <a href="https://www.linkedin.com/in/abhishek-krishna-s-610529307"
-         target="_blank"
-         style="text-decoration:none;color:#7fa1ff;display:flex;align-items:center;gap:8px;">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#7fa1ff" viewBox="0 0 16 16">
-          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 
-          1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zM4.943 13.083V6.169H2.542v6.914h2.401zm-1.2-7.876c.837 
-          0 1.358-.554 1.358-1.248-.015-.708-.52-1.248-1.342-1.248-.822 
-          0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 
-          7.876h2.4V9.359c0-.2.014-.399.073-.542.161-.399.527-.813 1.142-.813 
-          0 .001 0 .001 0 0 .807 0 1.13.614 1.13 1.515v3.564H15V9.25c0-2.072-1.104-3.036-2.576-3.036-1.189 
-          0-1.722.66-2.022 1.123v.024h-.016l.016-.024V6.169h-2.4c.03.66 
-          0 6.914 0 6.914z"/>
-        </svg>
-        LinkedIn
-      </a>
-
-      <!-- Gmail -->
-      <a href="mailto:kabhishek1170@gmail.com"
-         style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#7fa1ff;">
-        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png"
-             width="20" height="20" alt="Gmail Logo" />
-        Gmail
-      </a>
-
-      <!-- Resume -->
-      <a href="Resume/Resume_Abhishek_Krishna.pdf" target="_blank"
-         style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#7fa1ff;">
-        <img src="https://cdn-icons-png.flaticon.com/512/337/337946.png"
-             width="20" height="20" alt="Resume Icon" />
-        Resume
-      </a>
-
-    </div>
-
-    <!-- CONTACT BUTTON -->
-    <p style="margin-top:15px;">
-      <a class="btn" href="#contact">Contact me</a>
-    </p>
-
-  </div>
-
-
-
-
-
-</div>
-
-    
-    </div>
-  </div>
-
-</section>
-
-  
-    <!-- ================= ABOUT ================== -->
-    <section id="about" class="container">
-      <div class="card">
-        <h2>About</h2>
-        <p class="muted">
-          I am a passionate cybersecurity professional with a B.Tech in Cyber Security and Cyber Forensics from Srinivas Institute of Engineering and Technology, Mangalore. And also, I have completed Offenso certified security professional(OCSP) certification course from Offenso hackers academy,Kochi. Currently I am working as ITOps engineer and parallelly developing my skills in Soc Activities, Vulnerability Assessment, Cyber Forensics , Network Security, Ethical Hacking. I am eager to apply my knowledge, learn from industry experts, and contribute to strengthening cybersecurity measures.
+        <p class="lead">
+          Cybersecurity professional with hands-on experience in
+          Security Operations, currently working as an IT Operations
+          Engineer at Cherrylabs Technology (P) Ltd. Working with
+          Microsoft Sentinel, Microsoft Defender, Azure Logic Apps,
+          security incident investigation, automation, and threat
+          intelligence using MISP.
         </p>
-<p>I am always open to learning, collaborating and exploring opportunities in cybersecurity. Let’s connect and collaborate!</p>
+
+        <!-- SOCIAL LINKS -->
+
+        <div class="hero-links">
+
+          <a class="social-link"
+             href="https://www.linkedin.com/in/abhishek-krishna-s-610529307"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 width="20" height="20"
+                 fill="#7fa1ff" viewBox="0 0 16 16">
+
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zM4.943 13.083V6.169H2.542v6.914h2.401zm-1.2-7.876c.837 0 1.358-.554 1.358-1.248-.015-.708-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 7.876h2.4V9.359c0-.2.014-.399.073-.542.161-.399.527-.813 1.142-.813.807 0 1.13.614 1.13 1.515v3.564H15V9.25c0-2.072-1.104-3.036-2.576-3.036-1.189 0-1.722.66-2.022 1.123v.024h-.016l.016-.024V6.169h-2.4c.03.66 0 6.914 0 6.914z"/>
+
+            </svg>
+
+            LinkedIn
+          </a>
+
+          <a class="social-link"
+             href="mailto:kabhishek1170@gmail.com">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png"
+                 alt="Gmail">
+
+            Gmail
+          </a>
+
+          <a class="social-link"
+             href="Resume/Resume_Abhishek_Krishna.pdf"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/337/337946.png"
+                 alt="Resume">
+
+            Resume
+          </a>
+
+        </div>
+
+        <p style="margin-top:25px">
+          <a class="btn" href="#contact">Contact Me</a>
+        </p>
+
       </div>
+
     </section>
 
-    <!-- ================= EDUCATION ================== -->
-    <section id="education" class="container">
-      <h2>Education</h2>
-      <div class="grid">
-        <div class="card">
-         <h3>B.Tech Cybersecurity & Cyber Forensics</h3>
-            <p>Srinivas University of Engineering and Technology, Mangalore (2021–2025)</p>
-            <p>Graduated from Srinivas university of Engineering and Technology, Where i could gain basic knowledge of cybersecurity and cyber forensics.
-               This helped me to make my cyber security foundation more strong and also helped me gain engineering knowlegde. </p>
-         
-        </div>
 
-        <div class="card">
-          <h3>Ethical Hacking</h3>
-          <p>Avodha Edu.tech, Kochi (2025)</p>
-          <p>By attending Ethical hacking course from avodha, it gave me more deep level knwoledge about Ethical hacking and could understand more basics of cyber security
-               like networking basics,different protocols and also i got introduced to different cyber security tools. </p>
+    <!-- ABOUT -->
 
-        </div>
-
-        <div class="card">
-          <h3>OCSP Certification</h3>
-          <p>Offenso Hackers Academy,Kochi (2025)</p>
-          <p>OCSP from offenso hackers academy gave me more deep hands on experience on working of cyber security tools.I could gain experience on Information gathering tools,
-               Network scanning tools, Vulnerability analysis and also i could build my soc engagements experiances by using different defensive tools. </p>
-
-        </div>
-      </div>
-    </section>
-
-  <!-- ================= EXPERIENCE ================== -->
-<section id="experience">
-  <h2>Work Experience</h2>
-
-  <div class="experience-item">
-    <h3>ITOps Engineer</h3>
-
-    <p>
-      <strong>Company:</strong> Cherrylabs Technology (P) Ltd
-      &nbsp;&nbsp; | &nbsp;&nbsp;
-      <strong>Duration:</strong> Feb 2026 – Present
-    </p>
-
-    <p>
-      SOC activities like monitoring, analyzing logs, handling security alerts & incidents using SIEM tools, supporting firewall and network security operations.
-    </p>
-
-  </div>
-</section>
-
-
-    <!-- ================= SKILLS ================== -->
-    <section id="skills" class="container">
-<h2>Skills</h2>
-<div class="grid">
-<div class="card"><li>Operating Systems:   Windows, Linux(kali )</li></div>
-<div class="card"><li>Technical Abilities: SOC, Vulnerability Assessment, Penetration Testing</li></div>
-<div class="card"><li>Network Technologies:  TCP/IP, UDP, DNS, OSI Layers</li></div>
-<div class="card"><li>Soc engagements:  SEIM Tools, MITRE frame work , Microsoft Sentinel, System support</li></div>
-<div class="card"><li>Network & Web Application Security:  Nmap, Burp Suite, Metasploit, Wireshark, Hydra</li></div>
-<div class="card"><li>Soft Skills:   Communication, Problem Solving, Research, Teamwork, Presentation, Adaptability</li></div>
-</div>
-</section>
-
-    <!-- ================= PROJECTS ================== -->
-    <section id="projects" class="container">
-    <h2>Projects</h2>
-    <div class="grid">
-        <div class="card">
-            <h3>Boomslang Phishing Detector</h3>
-            <p>Proud to present Boomslang Phishing Detector, We focused on combating the growing threat of phishing attacks. Our system is designed to detect phishing URLs in real-time using a combination of machine learning and deep learning techniques.</p>
-
-<li>Key Features:</li>
-<li>Analyzed over 1 million URLs from open-source datasets</li>
-<li>Extracted 30+ features (lexical, content-based, and host-based)</li>
-<li>Implemented ML models: Random Forest, Logistic Regression</li>
-<li>Developed deep learning models: CNN, LSTM, and CNN-LSTM hybrid</li>
-<li>Database taken from: Phish Tank, Kaggle</li>
-<li>Designed a user-friendly interface for real-time phishing URL detection</li>
-
-<p>This project deepened our understanding of cybersecurity, threat analysis, feature engineering, and automation in phishing prevention, This also helped as in giving a phishing awareness to different category of people like normal citizens who are not more advanced in technologies, company staffs, students etc.
-</p>
-        </div>
-    </div>
-</section>
-
-    <!-- ================= INTERNSHIPS ================== -->
-    <section id="internships" class="container">
+    <section id="about">
       <div class="card">
+
+        <h2>About Me</h2>
+
+        <p class="muted">
+          Cybersecurity professional with 1 year of hands-on experience
+          in Security Operations (SOC) and currently working as an
+          IT Operations Engineer at Cherrylabs Technology (P) Ltd.
+          Experienced in security incident monitoring, investigation,
+          and threat detection using Microsoft Sentinel and
+          Microsoft Defender.
+        </p>
+
+        <p class="muted">
+          Skilled in developing security automation workflows using
+          Azure Logic Apps, including incident investigation automation
+          and other SOC operational processes. Hands-on experience in
+          deploying and managing a MISP environment to improve threat
+          intelligence visibility and support IoC management.
+        </p>
+
+        <p class="muted">
+          A quick learner with strong analytical, problem-solving,
+          and communication skills, eager to contribute to cybersecurity
+          solutions, strengthen organizational security, and achieve
+          team success.
+        </p>
+
+        <p>
+          I am always open to learning, collaborating, and exploring
+          opportunities in cybersecurity. Let's connect and collaborate!
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+      <h2>Education</h2>
+
+      <div class="grid">
+
+        <div class="card">
+
+          <h3>B.Tech Cybersecurity & Cyber Forensics</h3>
+
+          <p>Srinivas University of Engineering and Technology,
+             Mangalore (2021–2025)</p>
+
+          <p class="muted">
+            Graduated with a foundation in cybersecurity,
+            cyber forensics, networking, and information security.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>Ethical Hacking</h3>
+
+          <p>Avodha Edu.tech, Kochi (2025)</p>
+
+          <p class="muted">
+            Completed ethical hacking training covering networking
+            fundamentals, reconnaissance, security tools, and
+            vulnerability analysis.
+          </p>
+
+        </div>
+
+        <div class="card">
+
+          <h3>OCSP Certification</h3>
+
+          <p>Offenso Hackers Academy, Kochi (2025)</p>
+
+          <p class="muted">
+            Gained practical exposure to information gathering,
+            network scanning, vulnerability analysis, and
+            defensive security operations.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- WORK EXPERIENCE -->
+
+    <section id="experience">
+
+      <h2>Work Experience</h2>
+
+      <div class="experience-item">
+
+        <h3>IT Operations Engineer</h3>
+
+        <p>
+          <strong>Company:</strong> Cherrylabs Technology (P) Ltd
+          &nbsp; | &nbsp;
+          <strong>Duration:</strong> February 2026 – Present
+        </p>
+
+        <p class="muted">
+          Working across IT Operations and Security Operations,
+          with hands-on involvement in security monitoring,
+          incident investigation, vulnerability monitoring,
+          and security automation.
+        </p>
+
+        <ul>
+
+          <li>
+            Monitor, analyze, and investigate security incidents
+            and alerts using Microsoft Sentinel and Microsoft Defender.
+          </li>
+
+          <li>
+            Perform SOC activities including alert triage,
+            threat analysis, incident investigation,
+            and vulnerability monitoring.
+          </li>
+
+          <li>
+            Develop and implement security automation workflows
+            using Azure Logic Apps to streamline incident
+            investigation and other SOC operational processes.
+          </li>
+
+          <li>
+            Build automation workflows for incident enrichment,
+            investigation activities, and repetitive security operations.
+          </li>
+
+          <li>
+            Deploy and configure a MISP (Malware Information
+            Sharing Platform) environment to improve threat
+            intelligence visibility and support centralized
+            IoC management.
+          </li>
+
+          <li>
+            Work on threat intelligence integration and monitoring
+            to support security analysis.
+          </li>
+
+          <li>
+            Support IT operations and security-related activities
+            to improve the organization's security posture.
+          </li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+      <h2>Technical Skills</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>SIEM & Security Operations</h3>
+          <p class="muted">
+            Microsoft Sentinel, Microsoft Defender, SOC Operations,
+            Security Incident Investigation, Alert Monitoring,
+            Threat Detection, Incident Response.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Security Automation</h3>
+          <p class="muted">
+            Azure Logic Apps, Sentinel Automation Rules,
+            Incident Investigation Automation,
+            Automated Incident Enrichment, SOC Workflow Automation.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Cloud & Security Technologies</h3>
+          <p class="muted">
+            Microsoft Azure, Microsoft Entra ID,
+            Microsoft Defender for Endpoint,
+            MISP (Malware Information Sharing Platform).
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Security Frameworks</h3>
+          <p class="muted">
+            MITRE ATT&CK, Threat Analysis,
+            Vulnerability Assessment, Penetration Testing.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Networking</h3>
+          <p class="muted">
+            TCP/IP, UDP, DNS, OSI Model,
+            Firewall Monitoring, Network Traffic Analysis.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Security Tools</h3>
+          <p class="muted">
+            Nmap, Burp Suite, Metasploit,
+            Wireshark, Hydra, Kali Linux.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Operating Systems</h3>
+          <p class="muted">
+            Windows, Linux (Kali/Ubuntu).
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <p class="muted">
+            Analytical Thinking, Problem Solving,
+            Communication, Research, Team Collaboration,
+            Adaptability.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+      <h2>Projects</h2>
+
+      <div class="grid">
+
+        <div class="card">
+
+          <h3>Boomslang Phishing Detector</h3>
+
+          <p class="muted">
+            Developed a phishing URL detection project focused on
+            identifying malicious and legitimate URLs using
+            machine learning and deep learning techniques.
+          </p>
+
+          <strong>Key Features:</strong>
+
+          <ul class="muted">
+
+            <li>Analyzed over 1 million URLs from open-source datasets.</li>
+
+            <li>Extracted 30+ lexical, content-based, and host-based features.</li>
+
+            <li>Implemented Random Forest and Logistic Regression models.</li>
+
+            <li>Developed CNN, LSTM, and CNN-LSTM hybrid models.</li>
+
+            <li>Used datasets from PhishTank and Kaggle.</li>
+
+            <li>Designed a user-friendly interface for real-time phishing URL detection.</li>
+
+          </ul>
+
+          <p class="muted">
+            The project helped develop practical knowledge in
+            cybersecurity, threat analysis, feature engineering,
+            machine learning, and phishing awareness.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- INTERNSHIPS -->
+
+    <section id="internships">
+
+      <div class="card">
+
         <h2>Internships</h2>
-        <div style="margin-top:8px">
-          <strong>2023 — Cyber Security Intern @ KAASHIV INFO.TECH, Chennai</strong>
-          <p class="muted">This internship provided hands-on exposure to core cybersecurity fundamentals, including threat analysis, system security practices, and network monitoring. I worked extensively with industry-standard security tools and performed practical tasks such as scanning, log analysis, and basic exploitation. Additionally, I gained experience using digital forensic toolkits to collect, analyze, and interpret evidence for investigative purposes.</p>
+
+        <div style="margin-top:18px">
+
+          <h3>Cyber Security Intern – KAASHIV INFO.TECH</h3>
+
+          <p><strong>2023 | Chennai</strong></p>
+
+          <p class="muted">
+            Gained hands-on exposure to cybersecurity fundamentals,
+            threat analysis, system security practices, and network
+            monitoring. Worked with security tools and performed
+            scanning, information gathering, and basic exploitation.
+            Also gained experience with digital forensic toolkits
+            for evidence collection and analysis.
+          </p>
+
         </div>
 
-<div style="margin-top:8px">
-          <strong>2024 — Cyber Security Intern @ ED INTERNS, Bangalore</strong>
-          <p class="muted">During this internship, I gained practical experience in vulnerability assessment, identifying weaknesses in systems and applications. I also engaged in SOC-related activities, learning how security operations are managed in real time. I could also develop a strong foundation in penetration testing fundamentals through hands-on tasks and tool usage.</p>
+        <div style="margin-top:22px">
+
+          <h3>Cyber Security Intern – ED INTERNS</h3>
+
+          <p><strong>2024 | Bangalore</strong></p>
+
+          <p class="muted">
+            Gained practical experience in vulnerability assessment,
+            SOC-related activities, security monitoring, and
+            penetration testing fundamentals through hands-on tasks.
+          </p>
+
         </div>
 
+      </div>
 
-    <!-- ================= CERTIFICATES ================== -->
-    <section id="certificates" class="container">
+    </section>
+
+
+    <!-- CERTIFICATES -->
+
+    <section id="certificates">
+
       <h2>Certificates</h2>
 
       <div class="cert-grid">
 
-        <!-- Certificate 1 -->
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/Ocsp_abhishek.pdf',
-          'Completed OCSP certification, gaining hands-on experience in both offensive techniques such as reconnaissance, exploitation, and privilege escalation, as well as defensive skills including log analysis, SIEM monitoring, and threat detection.')">
-          <img src="certs/Ocsp_abhishek_page-0001.jpg">
+          'Completed OCSP certification, gaining hands-on experience in offensive and defensive cybersecurity techniques including reconnaissance, exploitation, log analysis, SIEM monitoring, and threat detection.')">
+
+          <img src="certs/Ocsp_abhishek_page-0001.jpg"
+               alt="OCSP Certificate">
+
           <p>OCSP – Offenso Hackers Academy</p>
+
         </div>
 
-        <!-- Certificate 2 -->
+
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/avodha_abhishek.pdf',
-          'Completed a hands-on ethical hacking training covering networking basics, reconnaissance, scanning, vulnerability analysis, and practical exposure to cybersecurity tools and attack methodologies.')">
-          <img src="certs/avodha_abhishek_page-0001.jpg">
-          <p>Avodha Ethical hacking</p>
+          'Completed hands-on ethical hacking training covering networking, reconnaissance, scanning, vulnerability analysis, and cybersecurity tools.')">
+
+          <img src="certs/avodha_abhishek_page-0001.jpg"
+               alt="Avodha Certificate">
+
+          <p>Avodha Ethical Hacking</p>
+
         </div>
 
-        <!-- Certificate 3 -->
+
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/SUIET_project_certificate.pdf',
-          'Secured Second Prize for presenting a well-designed cybersecurity project — Boomslang Phishing Detector — which used machine learning and deep learning models to identify phishing URLs with high accuracy, showcasing strong practical implementation, research, and teamwork.')">
-          <img src="certs/SUIET_project_certificate_page-0001.jpg">
-          <p>Project Exhibition</p>
+          'Secured Second Prize for presenting the Boomslang Phishing Detector project at the college project exhibition.')">
+
+          <img src="certs/SUIET_project_certificate_page-0001.jpg"
+               alt="Project Exhibition Certificate">
+
+          <p>Project Exhibition – Second Prize</p>
+
         </div>
 
-          <!-- Certificate 4 -->
+
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/KaaShiv_Certificate_compressed.pdf',
-          'Gained real-time foundational experience in scanning, monitoring, and analysing system vulnerabilities during the cybersecurity internship at Kaashiv Infotech.')">
-          <img src="certs/KaaShiv_Certificate_compressed_page-0001.jpg">
-          <p>KaaShiv internship Certificate</p>
+          'Gained practical foundational experience in scanning, monitoring, and analyzing system vulnerabilities during the Kaashiv Infotech internship.')">
+
+          <img src="certs/KaaShiv_Certificate_compressed_page-0001.jpg"
+               alt="Kaashiv Internship Certificate">
+
+          <p>Kaashiv Internship Certificate</p>
+
         </div>
 
 
-          <!-- Certificate 5 -->
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/ED interns certificate.pdf',
-          'Completed a cybersecurity internship that provided real-time exposure to core skills including information gathering, scanning techniques, and identifying basic security weaknesses.')">
-          <img src="certs/ED_interns_certificate_page-0001.jpg">
-          <p>ED internship Certificate</p>
+          'Completed cybersecurity internship training with exposure to information gathering, scanning, and vulnerability identification.')">
+
+          <img src="certs/ED_interns_certificate_page-0001.jpg"
+               alt="ED Internship Certificate">
+
+          <p>ED Internship Certificate</p>
+
         </div>
 
-         
-           <!-- Certificate 6 -->
+
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/Offenso_ctf_certificate.pdf',
-          'Engaged in Offenso Hacker Academy’s CTF event, applying practical skills in problem-solving, vulnerability analysis, and real-time attack scenarios. It also helped in gaining hands-on exposure to solving real-world cybersecurity challenges.')">
-          <img src="certs/Offenso_ctf_certificate_page-0001.jpg">
+          'Participated in Offenso Hacker Academy CTF activities involving cybersecurity problem-solving and vulnerability analysis.')">
+
+          <img src="certs/Offenso_ctf_certificate_page-0001.jpg"
+               alt="CTF Certificate">
+
           <p>CTF Participation</p>
+
         </div>
 
-               <!-- Certificate 7 -->
+
         <div class="cert-item"
+          role="button"
+          tabindex="0"
           onclick="openCert('certs/Deloitte certification.pdf',
-          'Finished Deloitte’s Cyber Security Job Simulation, developing skills in threat analysis, incident response, and security assessment tasks used in industry environments.')">
-          <img src="certs/Deloitte_certification_page-0001.jpg">
-          <p>Deloitte Certificate</p>
-        </div>
+          'Completed Deloitte Cyber Security Job Simulation, gaining exposure to threat analysis, incident response, and security assessment tasks.')">
 
+          <img src="certs/Deloitte_certification_page-0001.jpg"
+               alt="Deloitte Certificate">
+
+          <p>Deloitte Certificate</p>
+
+        </div>
 
       </div>
+
     </section>
 
-    <!-- MODAL POPUP -->
-    <div id="certModal">
+
+    <!-- CERTIFICATE MODAL -->
+
+    <div id="certModal"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Certificate viewer"
+         onclick="if(event.target === this) closeCert()">
+
       <div class="modal-content">
-        <span class="close-btn" onclick="closeCert()">&times;</span>
-        <iframe id="certFrame" src=""></iframe>
+
+        <span class="close-btn"
+              role="button"
+              tabindex="0"
+              aria-label="Close certificate"
+              onclick="closeCert()">&times;</span>
+
+        <iframe id="certFrame"
+                src=""
+                title="Certificate PDF viewer">
+        </iframe>
+
         <p id="certText" class="cert-desc"></p>
+
       </div>
-    </div>
-
-<!-- ================= CONTACT ================== -->
-<section id="contact" class="container">
-  <div class="card">
-    <h2>Contact</h2>
-
-    <div style="margin-top:20px; line-height:1.8; color:var(--muted);">
-
-      <p><strong style="color:var(--accent);">📍 Location:</strong> Wayanad, Kerala, India</p>
-
-      <p><strong style="color:var(--accent);">📞 Phone:</strong> +91 8848116950</p>
-
-      <p><strong style="color:var(--accent);">📧 Email:</strong> kabhishek1170@gmail.com</p>
-
-      <p><strong style="color:var(--accent);">🌏 Nationality:</strong> Indian</p>
 
     </div>
 
-  </div>
-</section>
 
+    <!-- CONTACT -->
 
+    <section id="contact">
+
+      <div class="card">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-details">
+
+          <p>
+            <strong>Location:</strong>
+            Wayanad, Kerala, India
+          </p>
+
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+918848116950" class="muted">
+              +91 8848116950
+            </a>
+          </p>
+
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:kabhishek1170@gmail.com" class="muted">
+              kabhishek1170@gmail.com
+            </a>
+          </p>
+
+          <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/abhishek-krishna-s-610529307"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="muted">
+              Visit My LinkedIn Profile
+            </a>
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
 
   </main>
 
-  <footer style="text-align:center;color:var(--muted);margin-top:40px">
-    © <span id="year"></span> Abhishek Krishna — Built with ❤️
+
+  <!-- FOOTER -->
+
+  <footer>
+    © <span id="year"></span> Abhishek Krishna S — Built with ❤️
   </footer>
 
 
-<!-- JS -->
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
+  <!-- JAVASCRIPT -->
 
-  function openCert(url, desc) {
-    document.getElementById("certFrame").src = url;
-    document.getElementById("certText").textContent = desc;
-    document.getElementById("certModal").style.display = "flex";
-  }
+  <script>
 
-  function closeCert() {
-    document.getElementById("certModal").style.display = "none";
-    document.getElementById("certFrame").src = "";
-  }
-</script>
+    // Automatic current year
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+
+    // Open certificate popup
+
+    function openCert(url, desc) {
+
+      document.getElementById("certFrame").src = url;
+
+      document.getElementById("certText").textContent = desc;
+
+      document.getElementById("certModal").style.display = "flex";
+
+      document.body.style.overflow = "hidden";
+    }
+
+
+    // Close certificate popup
+
+    function closeCert() {
+
+      document.getElementById("certModal").style.display = "none";
+
+      document.getElementById("certFrame").src = "";
+
+      document.body.style.overflow = "";
+    }
+
+
+    // Close modal using Escape key
+
+    document.addEventListener("keydown", function(event) {
+
+      if (event.key === "Escape") {
+        closeCert();
+      }
+
+    });
+
+
+    // Certificate cards keyboard support
+
+    document.querySelectorAll(".cert-item").forEach(function(item) {
+
+      item.addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          item.click();
+        }
+
+      });
+
+    });
+
+  </script>
 
 </body>
 </html>
-
-
-
-
-
-
